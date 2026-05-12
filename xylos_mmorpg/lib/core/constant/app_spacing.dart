@@ -1,0 +1,13 @@
+library;
+
+class AppSpacing {
+  AppSpacing._();
+  static const double xs         = 4.0;
+  static const double sm         = 8.0;
+  static const double md         = 12.0;
+  static const double lg         = 16.0;
+  static const double xl         = 20.0;
+  static const double xxl        = 28.0;
+  static const double cardRadius = 8.0;
+  static const double panelRadius = 12.0;
+}

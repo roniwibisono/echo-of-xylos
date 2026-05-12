@@ -1,0 +1,19 @@
+// Application-level settings for the Xylos MMORPG target.
+//
+// This may be overridden by the target's base configuration file.
+
+// The application's name. By default this is also the title of the main window.
+PRODUCT_NAME = Xylos MMORPG
+
+// The application's bundle identifier
+PRODUCT_BUNDLE_IDENTIFIER = com.xylos.mmorpg
+
+// The copyright displayed in the About Box.
+PRODUCT_COPYRIGHT = Copyright © 2025 Xylos Studios. All rights reserved.
+
+// Set to true to automatically manage signing
+DEVELOPMENT_TEAM =
+CODE_SIGN_IDENTITY = -
+
+// macOS minimum version
+MACOSX_DEPLOYMENT_TARGET = 10.14

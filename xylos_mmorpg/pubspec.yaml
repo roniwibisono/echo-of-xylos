@@ -1,0 +1,78 @@
+name: xylos_mmorpg
+description: "Echo of Xylos — 2D MMORPG built with Flutter + Flame + Nakama"
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ── Game Engine ──────────────────────────────────────────────
+  flame: ^1.18.0
+  flame_tiled: ^3.1.1
+
+  # ── Backend (Nakama) ─────────────────────────────────────────
+  nakama: ^1.0.0
+
+  # ── State Management ─────────────────────────────────────────
+  flutter_riverpod: ^3.3.1
+  riverpod_annotation: ^4.0.2
+
+  # ── Local Storage ────────────────────────────────────────────
+  shared_preferences: ^2.2.3
+  sqflite: ^2.3.3+1
+  path: ^1.9.0
+
+  # ── Networking & Serialization ───────────────────────────────
+  http: ^1.2.1
+  dio: ^5.4.3+1
+
+  # ── UI & Utilities ───────────────────────────────────────────
+  google_fonts: ^8.1.0
+  flutter_animate: ^4.5.0
+  cached_network_image: ^3.3.1
+  audioplayers: ^6.0.0
+  uuid: ^4.4.0
+  intl: ^0.20.2
+  equatable: ^2.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.4.11
+  riverpod_generator: ^4.0.3
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/sprites/solan/
+    - assets/images/sprites/progenoi/
+    - assets/images/sprites/drakonid/
+    - assets/images/sprites/nordari/
+    - assets/images/sprites/felyne/
+    - assets/images/sprites/shared/
+    - assets/images/tilesets/
+    - assets/images/ui/
+    - assets/images/home/
+    - assets/maps/
+    - assets/audio/
+
+  fonts:
+    - family: Orbitron
+      fonts:
+        - asset: assets/fonts/Orbitron-Regular.ttf
+        - asset: assets/fonts/Orbitron-Bold.ttf
+          weight: 700
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+        - asset: assets/fonts/Inter-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Inter-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Inter-Bold.ttf
+          weight: 700
